@@ -1,0 +1,54 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color:white;
+    color:black;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+}
+
+h1, h2 {
+    color: silver;
+    text-align: center;
+}
+
+.container {
+    display: flex; 
+    margin: 20px auto;
+    max-width: 1000px;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.recipe-content {
+    flex: 2; 
+}
+
+
+.recipe-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+ul, ol {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color:white;
+    color: white;
+    bottom: 0;
+   
+}
+
+
